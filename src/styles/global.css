@@ -1,11 +1,13 @@
 @import "tailwindcss";
 
+@theme inline {
+  --font-sans: var(--font-inter);
+}
+
 @theme {
   --color-theme-blue: #4e80ee;
   --color-theme-black: #030616;
   --color-theme-gray: #d2d5da;
   --color-theme-light-gray: #f8fafc;
   --color-theme-white: #ffffff;
-
-  --font-inter: "Inter", sans-serif;
 }
